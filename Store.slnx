@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Store.Application/Store.Application.csproj" />
+  <Project Path="Store.Common/Store.Common.csproj" />
+  <Project Path="Store.Domain/Store.Domain.csproj" />
+  <Project Path="Store.Infrastructure/Store.Infrastructure.csproj" />
+  <Project Path="Store.Presentation/Store.Presentation.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>
